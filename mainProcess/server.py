@@ -42,6 +42,7 @@ PW_VARIANTS = {
 FS_VARIANTS = {
     'fedsim_g3': (3, 'uniform'),
     'fedsim_g5': (5, 'uniform'),
+    'fedsim_g7': (7, 'uniform')
 }
 
 ALGOS = ('fedavg', 'fedprox', *PW_VARIANTS, *FS_VARIANTS)
