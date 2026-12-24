@@ -1,0 +1,9 @@
+skenario,algoritma,acc,f1,auc,prauc
+Ml02_65clients,fedavg,0.6338,0.3711,0.6322,0.3077
+Ml02_65clients,fedpairwise_T0.01_d0,0.6984,0.4396,0.7159,0.4049
+Ml02_65clients,fedpairwise_T0.01_d0.3,0.6906,0.4282,0.7034,0.3869
+Ml02_65clients,fedpairwise_T0.01_d0.5,0.6806,0.4161,0.6901,0.3696
+Ml02_65clients,fedprox,0.6311,0.3757,0.636,0.3108
+Ml02_65clients,fedsim_g3,0.6561,0.4187,0.6914,0.3654
+Ml02_65clients,fedsim_g5,0.4327,0.2459,0.4072,0.1879
+Ml02_65clients,fedsim_g7,0.5162,0.3135,0.5249,0.2379

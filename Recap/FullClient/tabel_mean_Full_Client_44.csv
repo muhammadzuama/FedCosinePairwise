@@ -1,0 +1,9 @@
+skenario,algoritma,acc,f1,auc,prauc
+Full_Client_44,fedavg,0.7017,0.4634,0.7374,0.4351
+Full_Client_44,fedpairwise_T0.01_d0,0.7039,0.4644,0.7398,0.4398
+Full_Client_44,fedpairwise_T0.01_d0.3,0.7036,0.4655,0.7404,0.4401
+Full_Client_44,fedpairwise_T0.01_d0.5,0.7038,0.4669,0.7404,0.4399
+Full_Client_44,fedprox,0.7,0.4644,0.7384,0.4366
+Full_Client_44,fedsim_g3,0.6945,0.4471,0.7214,0.4095
+Full_Client_44,fedsim_g5,0.6957,0.4484,0.7215,0.4111
+Full_Client_44,fedsim_g7,0.6979,0.4559,0.7264,0.4186
