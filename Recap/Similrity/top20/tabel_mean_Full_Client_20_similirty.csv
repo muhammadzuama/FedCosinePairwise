@@ -1,0 +1,12 @@
+skenario,algoritma,acc,f1,auc,prauc
+Full_Client_20_similirty,fedavg,0.7122,0.4498,0.7262,0.4193
+Full_Client_20_similirty,fedpairwise_T0.01_d0,0.7197,0.4558,0.7337,0.4301
+Full_Client_20_similirty,fedpairwise_T0.01_d0.3,0.7176,0.4578,0.7344,0.4302
+Full_Client_20_similirty,fedpairwise_T0.01_d0.5,0.7163,0.4584,0.734,0.4295
+Full_Client_20_similirty,fedprox,0.711,0.4525,0.7285,0.4224
+Full_Client_20_similirty,fedsim_g3,0.7045,0.4235,0.6986,0.3838
+Full_Client_20_similirty,fedsim_g5,0.707,0.437,0.7116,0.3991
+Full_Client_20_similirty,fedsim_g7,0.7081,0.4428,0.7162,0.4063
+Full_Client_20_similirty,simprox,0.7167,0.4575,0.7335,0.429
+Full_Client_20_similirty,simprox_nosoftmax,0.7185,0.4578,0.7343,0.4306
+Full_Client_20_similirty,simprox_static,0.7167,0.4575,0.7335,0.4291
