@@ -1,2 +1,5 @@
 # Virtual Environment
 .fed/
+
+echo ".DS_Store" >> .gitignore
+echo "**/.DS_Store" >> .gitignore
